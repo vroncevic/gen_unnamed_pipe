@@ -55,3 +55,8 @@ class TestGenUnnamedPipeCommand(unittest.TestCase):
         definition = GenUnnamedPipeCommandDefinition()
         executor = GenUnnamedPipeCommandExecutor(definition)
         self.assertTrue(isinstance(str(executor), str))
+
+    def test_executor_get_definition(self) -> None:
+        definition = GenUnnamedPipeCommandDefinition()
+        executor = GenUnnamedPipeCommandExecutor(definition)
+        self.assertEqual(executor.get_definition(), definition)
